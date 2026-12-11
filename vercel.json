@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "buildCommand": "cat azaroth-web.zip.part* > /tmp/azaroth-web.zip && rm -rf public && mkdir -p public && unzip -o -q /tmp/azaroth-web.zip -d public",
+  "outputDirectory": "public",
+  "cleanUrls": false,
+  "trailingSlash": true
+}
